@@ -1,0 +1,47 @@
+<h2>Intervju (2019/20)</h2>
+
+***
+Poštovani, moja tema za rad na projektu je elektronsko gladanje. Mislio sam to uraditi na način da se u prozoru ponudi za koju poziciju se bira koji kandidat. Tačnije(predsjednik, potpredsjednik te zamjenik) i sada klikom na jednu od tih mogućih pozicija treba da se prikažu svi mogući kandidati koji su se kandidovali za tu poziciju. Potom klikom na dugme "Glasaj" taj glas treba da se spremi u bazu podataka i na taj način da se omogući glasanje za svaku od ponuđenih pozicija. Da bismo na kraju prikazali konačne rezultate prozor će imati i polje za korisničko ime i lozinku koja bi bila jedinstvena te bi taj korisnik koji je ujedno i admin apliakcije imao uvid u stanje glasova. Također po Vašoj želji postoji i mogućnost da se omogući unos imena prezimena i ostalih podataka poput jmbg i slslično za svakog glasače mada na taj način neće biti anonimni glasovi. Da li želite da se radi na taj način i ukoliko želite kako to treba izgledati? To je bio neki opis zamišljene aplikacije. Moja pitanja su sljedeća: 
+1.Koje sve informacije je potrebno prikazivati o kandidatima?
+2. Da li je potrebno da se omogući i biranje stranke?
+3. Ukoliko je na 2. pitanje odgovor "Da" na koji način to treba omogućiti?
+4. Da li su dovoljne 3 zamišljene funckije ili taj broj ipak treba da bude veći?
+5. Ukoliko je na 4. pitanje odgovor da kojen
+ su to funkcije?
+6. Kako treba da izgleda korisnički interfejs?
+7. Šta se sve treba omogućiti adminu, te da li je dovoljno da postoji jedan korisnik koji je admin ili je potrebno da ih ima više?
+8. Da li korisničko ime i lozinku admina sam biram ili će to biti neka vaša proizvoljna?
+9. Da li je potrebno omogućiti promjenu šifre ili imena?
+10. Da li je potrebno generisati neku random šifru koja ce biti jedinstvena za svakog glasača?
+11. Da li treba postaviti vremenski rok u okviru kojeg je moguće gledati i ako je odgovor "Da" kako određujemo taj vremenski interval?
+12. Još na kraju da li Vi kao korisnik imate nekih zamjerki, savjeta za poboljšanje same ideje, primjedbi ili nekih specijalnih  želja koje biste željeli u Vašoj aplikaciji?
+
+Unaprijed hvala na izdvojenom vremenu.
+
+
+***
+
+
+Pozdrav,
+
+U nastavku slijede odgovori.
+- Zamisao glasanja je dobra, uz jednu izmjenu koja ustvari predstavlja da korisnici nemaju korisničko ime i lozinku, već prilikom glasanja unose svoj matični broj i broj lične karte. Ono što je obavezno jeste da se uz glas ne povezuje ništa od ovih podataka, već samo da se spašava u bazu kako bi administrator imao uvid u glasače i neovisno od njih u glasove.
+- Administrator mora imati mogućnost prijave i pregleda svih glasova i glasača (koji su kao što sam već rekao neovisni jedni od drugih).
+- Potrebno je da prozor sadrži formu za glasanje u kojem će biti prikazane opcije za glasanje (ponudite nam najbolji način za prikaz kandidata/stranaka i funkcija)
+1. Njihove lične podatke i stranku.
+2. Potrebno je omogućiti, već sam naveo da nam ponudite najbolji način. 
+3. Moj prijedlog je da napravite nešto slično kao sa glasanjem za konkretne kandidate.
+4. Dovoljne su tri funkcije.
+5. /
+6. Korisnički interfejs treba da bude ugodan i bez pretjerano jarkih boja. Ponudite nam najbolje rješenje u tom smislu.
+7. Može postojati više administratora. Funkcionalnosti su već objašnjene.
+8. Za prezentacijsku verziju možete vi unijeti svoje podatke.
+9. Omogućiti promjenu šifre.
+10. Kao što sam već napisao, nije potrebno praviti korisničke račune za glasače.
+11. Nema potrebe za tom funkcionalnošću.
+12. Sve dodatne stvari su već navedene.
+
+Nadam se da ste dobili očekivane odgovore na vaša pitanja.
+
+Srdačno,
+Džan Tabaković
